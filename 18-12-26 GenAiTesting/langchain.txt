@@ -1,0 +1,4 @@
+language framework(langchain) -to interact with llm
+LLM(large language model)--connects through API key
+User Query 
+result

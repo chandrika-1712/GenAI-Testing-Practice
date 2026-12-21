@@ -1,0 +1,19 @@
+**Prompts**
+input from the user 
+Example 1: 
+hey chatgpt, give me the reason of hair fall
+hey chatgpt, behave like the expert dermatologist, analyse and then give me the reasons of hairfall
+
+Example 2:
+WAP to sort an array
+hey llm, you are the java developer and WAP to sort an array
+
+
+**Types of prompts**
+1. Static Prompt
+2. Dynamic Prompt
+ list of tuples
+ list of dictionary
+ chatPrompttemplate
+ semidynamic prompt
+ prompt history

@@ -1,0 +1,11 @@
+1.create a new folder
+2.Open vs code inside the folder
+3.create a python environment
+ python -m venv venv(name)
+4.Activate the virtual environment
+ venv/Script/Activate
+ ./venv/Scripts\Activate.ps1
+5.create requirements.txt
+6.install the packages 
+ pip install -r requirements.txt
+7.Verify the langchain requirements 
