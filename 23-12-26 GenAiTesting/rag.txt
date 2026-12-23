@@ -1,0 +1,7 @@
+RAG:
+Uploader file---->split the text---->vector embedding---->retreival
+
+Embedding-numerical representation
+n dimensional number of text
+in n dimension---each number is a attribute
+for ex cat-gender
